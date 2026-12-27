@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ ɢᴜʀᴜᴋᴜᴍᴀʀ!
+# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ ɢᴜʀᴜ SHETTY!
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C56A90&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=70&lines=Java+Developer+%7C+Backend+Developer;Spring+Boot+%E2%80%A2+Hibernate+%E2%80%A2+React.js;Building+scalable%2C+real-world+applications" alt="Typing SVG" />
 
